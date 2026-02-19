@@ -7,13 +7,13 @@
   "dependencies": {},
   "devDependencies": {
     "7zip-bin": "^2.2.7",
-    "aws-sdk": "^2.157.0",
+    "aws-sdk": "^2.1693.0",
     "cmake-js": "^3.5.0",
     "colors": "^1.1.2",
     "inquirer": "^4.0.0",
-    "js-yaml": "^3.10.0",
+    "js-yaml": "^3.14.2",
     "progress": "^2.0.0",
-    "semver": "^5.4.1",
+    "semver": "^5.7.2",
     "sentry-cli-binary": "^1.24.1",
     "shelljs": "^0.7.8"
   }
